@@ -102,6 +102,33 @@ header .cart {
   background: #e63946;
 }
 
+.container{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+}
+.about{
+    
+    display: inline;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.Nav{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+.Profile{
+    display: inline-flex;
+    align-items: center;
+}
+img{
+   
+    height: 50px;
+    width: 50px;
+    
+
 /* Responsive */
 @media (max-width: 768px) {
   header .search-bar input {

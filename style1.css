@@ -1,0 +1,117 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 20px;
+}
+
+.product-page {
+  display: flex;
+  gap: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 1100px;
+  margin: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Left side - product image */
+.product-image img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+/* Right side - product info */
+.product-info {
+  flex: 1;
+}
+
+.product-info h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.rating {
+  color: #e6a700;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #e63946;
+  margin-bottom: 5px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.discount {
+  color: green;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.tax {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.offers {
+  margin: 15px 0;
+}
+
+.offers h4 {
+  margin-bottom: 8px;
+}
+
+.offers ul {
+  padding-left: 20px;
+}
+
+.stock {
+  margin: 15px 0;
+}
+
+.in-stock {
+  color: green;
+  font-weight: bold;
+}
+
+.actions {
+  margin: 20px 0;
+}
+
+.actions select {
+  padding: 5px;
+  margin-right: 10px;
+}
+
+.actions button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.actions .cart {
+  background: #f0c14b;
+}
+
+.actions .buy {
+  background: #ff9900;
+  color: white;
+}
+
+.protection {
+  margin-top: 15px;
+  font-size: 14px;
+}
